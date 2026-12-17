@@ -1,0 +1,12 @@
+Kreirajte klasu Knjiga koja predstavlja knjigu u biblioteci.
+
+Klasa treba sadržavati sljedeće atribute:
+- naslov – naziv knjige
+- autor – ime autora
+- broj_stranica – ukupan broj stranica knjige
+- procitane_stranice – broj pročitanih stranica, na početku 0
+Kreirajte sljedeće metode:
+- prikazi_info() – prikazuje sve informacije o knjizi.
+- citaj(stranice) – povećava broj pročitanih stranica za proslijeđenu vrijednost.
+- preostalo_stranica() – ispisuje koliko je stranica ostalo za čitanje. 
+
